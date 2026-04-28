@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit Forge Labs | Autonomous Systems</title>
+  <meta name="description" content="A cinematic, scroll-driven website for an autonomous robotics and research lab." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="logo">OFL</a>
+    <button class="menu-toggle" aria-label="Open Menu">
+      <span class="menu-icon"></span>
+    </button>
+  </header>
+
+  <div class="nav-overlay">
+    <nav class="nav-menu">
+      <a href="#intro" class="nav-link">Intro</a>
+      <a href="#skills" class="nav-link">Capabilities</a>
+      <a href="#tech" class="nav-link">Stack</a>
+      <a href="#showcase" class="nav-link">Showcase</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#faq" class="nav-link">Notes</a>
+    </nav>
+  </div>
+
+  <div class="progress-wrap" aria-hidden="true">
+    <div class="progress-line" id="progressLine"></div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <main id="app">
+    <section class="hero">
+      <img class="hero-media hero-parallax" src="assets/images/call-of-duty-black-3840x2160-26261.jpg" alt="Hero background" />
+      <div class="hero-content hero-parallax">
+        <div class="hero-copy">
+          <p class="kicker hero-line">Orbit Forge Labs</p>
+          <h1 class="hero-line">Autonomy<br />at Scale</h1>
+          <p class="hero-sub hero-line">We design intelligent robotic systems for exploration, logistics, and critical infrastructure.</p>
+        </div>
+      </div>
+      <div class="scroll-enter enter-indicator">
+        <span>(scroll to enter)</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="section reveal" id="intro">
+      <div class="container intro-copy">
+        <h2 class="display">
+          <span class="line intro-line">Research-first architecture.</span>
+          <span class="line intro-line">Mission-ready machines.</span>
+          <span class="line muted intro-line">Every subsystem earns its power budget.</span>
+        </h2>
+      </div>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <div class="container skills-grid">
+        <div class="skills-left">
+          <p class="section-label">Programs / Capabilities</p>
+          <h3 class="display">Operational<br />Modules</h3>
+        </div>
+        <div class="skills-right">
+          <article class="skill-card">
+            <p class="skill-no">01</p>
+            <div>
+              <h4 class="skill-title">Perception and Mapping</h4>
+              <p class="skill-body">Sensor fusion pipelines for scene understanding, localization, and real-time terrain modeling.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <p class="skill-no">02</p>
+            <div>
+              <h4 class="skill-title">Navigation and Control</h4>
+              <p class="skill-body">Path planning, obstacle negotiation, and adaptive control loops for uncertain environments.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <p class="skill-no">03</p>
+            <div>
+              <h4 class="skill-title">Fleet Intelligence</h4>
+              <p class="skill-body">Cloud coordination for multi-agent behavior, dispatch optimization, and live mission telemetry.</p>
+            </div>
+          </article>
+          <article class="skill-card">
+            <p class="skill-no">04</p>
+            <div>
+              <h4 class="skill-title">Safety and Compliance</h4>
+              <p class="skill-body">Fail-safe behaviors, audit trails, and standards-driven validation before field deployment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="tech">
+      <div class="container">
+        <p class="section-label">Platform Stack</p>
+        <h3 class="display">Systems as<br />Infrastructure</h3>
+        <div class="tech-grid">
+          <article class="tech-card"><h4 class="tech-name">ROS 2</h4><p class="tech-detail">Distributed robotic middleware</p></article>
+          <article class="tech-card"><h4 class="tech-name">NVIDIA Jetson</h4><p class="tech-detail">Edge AI inference stack</p></article>
+          <article class="tech-card"><h4 class="tech-name">SLAM Suite</h4><p class="tech-detail">Localization and map construction</p></article>
+          <article class="tech-card"><h4 class="tech-name">PX4</h4><p class="tech-detail">Flight and mobility control</p></article>
+          <article class="tech-card"><h4 class="tech-name">MQTT Mesh</h4><p class="tech-detail">Low-latency telemetry bus</p></article>
+          <article class="tech-card"><h4 class="tech-name">TensorRT</h4><p class="tech-detail">Model optimization runtime</p></article>
+          <article class="tech-card"><h4 class="tech-name">Digital Twin</h4><p class="tech-detail">Scenario simulation platform</p></article>
+          <article class="tech-card"><h4 class="tech-name">Ops Console</h4><p class="tech-detail">Mission command interface</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="showcase">
+      <div class="container showcase">
+        <figure class="showcase-item">
+          <img class="parallax-media" src="assets/images/call-of-duty-black-3840x2160-22670.jpg" alt="Chapter one visual" loading="lazy" />
+          <div class="showcase-overlay"></div>
+          <figcaption class="showcase-caption">Field Trial 01</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img class="parallax-media" src="assets/images/call-of-duty-black-3840x2160-23674.jpg" alt="Chapter two visual" loading="lazy" />
+          <div class="showcase-overlay"></div>
+          <figcaption class="showcase-caption">Field Trial 02</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <img class="parallax-media" src="assets/images/call-of-duty-black-3840x2160-24131.jpg" alt="Chapter three visual" loading="lazy" />
+          <div class="showcase-overlay"></div>
+          <figcaption class="showcase-caption">Field Trial 03</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section process-shell" id="process">
+      <div class="process-wrap">
+        <div class="process-grid">
+          <div class="process-rail">
+            <div class="process-progress"></div>
+          </div>
+          <div>
+            <p class="section-label">Mission Pipeline</p>
+            <h3 class="display">Scroll Through<br />the Deployment Cycle</h3>
+          </div>
+          <div class="process-steps">
+            <article class="step"><p class="step-no">01</p><p class="step-copy">Model terrain, hazards, and signal conditions.</p></article>
+            <article class="step"><p class="step-no">02</p><p class="step-copy">Calibrate autonomy stack in simulation.</p></article>
+            <article class="step"><p class="step-no">03</p><p class="step-copy">Validate safety envelope in controlled zones.</p></article>
+            <article class="step"><p class="step-no">04</p><p class="step-copy">Launch fleet with live monitoring and fallback logic.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <p class="section-label">FAQ</p>
+        <h3 class="display">Program<br />Notes</h3>
+        <div class="faq-wrap">
+          <article class="faq-item">
+            <button class="faq-q" type="button">
+              <span>How reliable is operation in low visibility?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Our perception stack combines thermal, lidar, and inertial data so navigation remains stable in fog, dust, and night conditions.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Can your robots run offline?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes. Core autonomy runs at the edge with local failover; cloud connectivity enhances coordination but is not required for safe operation.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Which industries do you deploy in first?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Initial deployments focus on mining, energy corridors, and remote logistics where human risk is high and uptime is mission critical.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <p class="footer-title">Autonomy for the hard places.</p>
+      <a class="footer-link" href="#">Orbit Forge Labs</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
